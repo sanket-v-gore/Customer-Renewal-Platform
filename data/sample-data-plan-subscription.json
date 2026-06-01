@@ -1,0 +1,39 @@
+{
+  "records": [
+    {
+      "attributes": { "type": "Account", "referenceId": "Account_Acme" },
+      "Name": "Acme Corp",
+      "Lifecycle_Stage__c": "Lead"
+    },
+    {
+      "attributes": { "type": "Plan__c", "referenceId": "Plan_Basic" },
+      "Name": "Basic",
+      "Price__c": 9.99,
+      "Duration__c": 30,
+      "Features__c": "HD streaming\n1 screen\nEmail support",
+      "Active__c": true,
+      "Is_Trial_Plan__c": false,
+      "Trial_Duration__c": 14
+    },
+    {
+      "attributes": { "type": "Plan__c", "referenceId": "Plan_Premium" },
+      "Name": "Premium",
+      "Price__c": 19.99,
+      "Duration__c": 30,
+      "Features__c": "4K streaming\n4 screens\nPriority support",
+      "Active__c": true,
+      "Is_Trial_Plan__c": false,
+      "Trial_Duration__c": 14
+    },
+    {
+      "attributes": { "type": "Subscription__c", "referenceId": "Sub_Acme_Basic" },
+      "Account__c": "@Account_Acme",
+      "Plan__c": "@Plan_Basic",
+      "Start_Date__c": "2026-04-01",
+      "Status__c": "Active",
+      "Auto_Renew__c": true,
+      "Discount_Percent__c": 0
+    }
+  ]
+}
+

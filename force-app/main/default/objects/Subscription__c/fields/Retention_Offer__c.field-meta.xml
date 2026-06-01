@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Retention_Offer__c</fullName>
+    <label>Retention Offer</label>
+    <description>Suggested retention offer text for at-risk subscriptions.</description>
+    <type>LongTextArea</type>
+    <length>2000</length>
+    <visibleLines>4</visibleLines>
+</CustomField>

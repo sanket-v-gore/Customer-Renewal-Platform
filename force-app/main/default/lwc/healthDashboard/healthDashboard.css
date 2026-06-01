@@ -1,0 +1,90 @@
+.kpi-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 0.75rem;
+    padding: 0.75rem;
+}
+
+.kpi {
+    border: 1px solid #e5e5e5;
+    border-radius: 0.5rem;
+    padding: 0.75rem;
+    background: #ffffff;
+}
+
+.kpi.danger {
+    border-color: #feded8;
+    background: #fff7f5;
+}
+
+.kpi-label {
+    font-size: 0.75rem;
+    color: #3e3e3c;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.kpi-value {
+    margin-top: 0.35rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #080707;
+}
+
+.health-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.75rem;
+    padding: 0.75rem;
+}
+
+.pill {
+    border-radius: 0.75rem;
+    padding: 0.9rem;
+    border: 1px solid #e5e5e5;
+    background: #ffffff;
+}
+
+.pill-title {
+    display: block;
+    font-weight: 700;
+}
+
+.pill-count {
+    display: block;
+    margin-top: 0.35rem;
+    font-size: 1.6rem;
+    font-weight: 800;
+}
+
+.pill-sub {
+    display: block;
+    margin-top: 0.15rem;
+    font-size: 0.8rem;
+    color: #3e3e3c;
+}
+
+.pill-good {
+    border-color: #cdefc4;
+    background: #f3f9f1;
+}
+
+.pill-warn {
+    border-color: #ffe9a9;
+    background: #fffaf0;
+}
+
+.pill-bad {
+    border-color: #feded8;
+    background: #fff7f5;
+}
+
+.pill-neutral {
+    border-color: #d8edff;
+    background: #f4f9ff;
+}
+
+.error {
+    color: #ba0517;
+    padding: 0.75rem;
+}

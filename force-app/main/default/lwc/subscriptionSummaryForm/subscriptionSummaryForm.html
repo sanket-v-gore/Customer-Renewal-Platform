@@ -1,0 +1,26 @@
+<template>
+    <lightning-card title="Subscription details" icon-name="standard:service_contract">
+        <div class="form-shell">
+            <lightning-record-view-form record-id={recordId} object-api-name="Subscription__c">
+                <div class="slds-grid slds-wrap slds-gutter_medium">
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-output-field field-name="Name"></lightning-output-field>
+                        <lightning-output-field field-name="Account__c"></lightning-output-field>
+                        <lightning-output-field field-name="Plan__c"></lightning-output-field>
+                        <lightning-output-field field-name="Status__c"></lightning-output-field>
+                        <lightning-output-field field-name="Health_Score__c"></lightning-output-field>
+                        <lightning-output-field field-name="Churn_Risk__c"></lightning-output-field>
+                    </div>
+                    <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                        <lightning-output-field field-name="Start_Date__c"></lightning-output-field>
+                        <lightning-output-field field-name="End_Date__c"></lightning-output-field>
+                        <lightning-output-field field-name="Trial_End_Date__c"></lightning-output-field>
+                        <lightning-output-field field-name="Is_Trial__c"></lightning-output-field>
+                        <lightning-output-field field-name="Auto_Renew__c"></lightning-output-field>
+                        <lightning-output-field field-name="Discount_Percent__c"></lightning-output-field>
+                    </div>
+                </div>
+            </lightning-record-view-form>
+        </div>
+    </lightning-card>
+</template>

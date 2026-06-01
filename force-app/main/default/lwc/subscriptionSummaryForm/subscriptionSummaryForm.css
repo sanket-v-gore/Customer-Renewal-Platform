@@ -1,0 +1,8 @@
+.form-shell {
+    padding: 0.25rem 0.75rem 0.75rem;
+}
+
+/* Tighten standard form spacing slightly inside the card */
+.form-shell lightning-output-field {
+    display: block;
+}

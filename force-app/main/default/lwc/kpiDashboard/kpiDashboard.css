@@ -1,0 +1,42 @@
+.kpi-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 0.75rem;
+    padding: 0.75rem;
+}
+
+.kpi {
+    border: 1px solid #e5e5e5;
+    border-radius: 0.5rem;
+    padding: 0.75rem;
+    background: #ffffff;
+}
+
+.kpi-good {
+    border-color: #cdefc4;
+    background: #f3f9f1;
+}
+
+.kpi-warn {
+    border-color: #ffe9a9;
+    background: #fffaf0;
+}
+
+.kpi-label {
+    font-size: 0.75rem;
+    color: #3e3e3c;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.kpi-value {
+    margin-top: 0.35rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #080707;
+}
+
+.error {
+    color: #ba0517;
+    padding: 0.75rem;
+}

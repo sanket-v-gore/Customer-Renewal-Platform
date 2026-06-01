@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Next_Plan__c</fullName>
+    <label>Next Plan (Upgrade/Downgrade)</label>
+    <type>Lookup</type>
+    <referenceTo>Plan__c</referenceTo>
+    <relationshipLabel>Scheduled Changes</relationshipLabel>
+    <relationshipName>ScheduledChanges</relationshipName>
+    <deleteConstraint>Restrict</deleteConstraint>
+</CustomField>
+

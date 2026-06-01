@@ -1,0 +1,24 @@
+<template>
+    <lightning-card title="Key metrics" icon-name="standard:metrics">
+        <template if:true={data}>
+            <div class="kpi-row">
+                <div class="kpi">
+                    <div class="kpi-label">Active subscriptions</div>
+                    <div class="kpi-value">{data.activeSubscriptions}</div>
+                </div>
+                <div class="kpi kpi-warn">
+                    <div class="kpi-label">Unpaid invoices</div>
+                    <div class="kpi-value">{data.unpaidInvoices}</div>
+                </div>
+                <div class="kpi kpi-good">
+                    <div class="kpi-label">Total payments (paid)</div>
+                    <div class="kpi-value">{paymentsDisplay}</div>
+                </div>
+            </div>
+        </template>
+
+        <template if:true={error}>
+            <div class="error">{message}</div>
+        </template>
+    </lightning-card>
+</template>

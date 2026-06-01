@@ -1,0 +1,63 @@
+<template>
+    <lightning-card title="Executive KPIs" icon-name="standard:metrics">
+        <template if:true={kpis}>
+            <div class="kpi-row">
+                <div class="kpi">
+                    <div class="kpi-label">Est. MRR</div>
+                    <div class="kpi-value">{mrrDisplay}</div>
+                </div>
+                <div class="kpi">
+                    <div class="kpi-label">Active subs</div>
+                    <div class="kpi-value">{kpis.activeSubscriptions}</div>
+                </div>
+                <div class="kpi">
+                    <div class="kpi-label">Renewal rate</div>
+                    <div class="kpi-value">{renewalDisplay}</div>
+                </div>
+                <div class="kpi">
+                    <div class="kpi-label">Churn rate</div>
+                    <div class="kpi-value">{churnDisplay}</div>
+                </div>
+                <div class="kpi danger">
+                    <div class="kpi-label">High risk count</div>
+                    <div class="kpi-value">{kpis.atRiskHighCount}</div>
+                </div>
+                <div class="kpi danger">
+                    <div class="kpi-label">Predicted monthly loss</div>
+                    <div class="kpi-value">{lossDisplay}</div>
+                </div>
+            </div>
+        </template>
+    </lightning-card>
+
+    <lightning-card title="Subscription health" icon-name="standard:signal">
+        <template if:true={summary}>
+            <div class="health-row">
+                <div class="pill pill-good">
+                    <span class="pill-title">Healthy</span>
+                    <span class="pill-count">{summary.healthyLow}</span>
+                    <span class="pill-sub">Low risk</span>
+                </div>
+                <div class="pill pill-warn">
+                    <span class="pill-title">Watch</span>
+                    <span class="pill-count">{summary.watchMedium}</span>
+                    <span class="pill-sub">Medium risk</span>
+                </div>
+                <div class="pill pill-bad">
+                    <span class="pill-title">Critical</span>
+                    <span class="pill-count">{summary.criticalHigh}</span>
+                    <span class="pill-sub">High risk</span>
+                </div>
+                <div class="pill pill-neutral">
+                    <span class="pill-title">Avg score</span>
+                    <span class="pill-count">{avgScoreDisplay}</span>
+                    <span class="pill-sub">0–100</span>
+                </div>
+            </div>
+        </template>
+
+        <template if:true={summaryError}>
+            <div class="error">{summaryError.body.message}</div>
+        </template>
+    </lightning-card>
+</template>

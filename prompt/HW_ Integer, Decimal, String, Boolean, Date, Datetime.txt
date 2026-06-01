@@ -1,0 +1,45 @@
+ ProjectDay 1:
+
+
+Context:
+I am building a Salesforce Subscription Management project in a Salesforce org (alias: sanketgs). 
+Core backend is already done: custom objects, fields, Apex, triggers, and tests.
+I have completed Day 1 UI foundation and deployed:
+- Apex class: PlanController
+- LWC: planCatalog
+Both are deployed successfully from project root:
+C:\Users\gores\OneDrive\Desktop\LWC
+
+Current status:
+- Custom app "Subscription Management" is visible.
+- Custom page "Subscription Management Home" exists.
+- Plan Catalog component is created/deployed.
+- I need step-by-step guidance in simple language and small commands only.
+- Please avoid long theory; give one task at a time and wait for my output.
+
+Project objects:
+- Plan__c
+- Subscription__c
+- Invoice__c
+- Payment__c
+
+Plan__c fields already used:
+- Price__c
+- Duration__c
+- Trial_Duration__c
+- Is_Trial_Plan__c
+- Active__c
+- Features__c
+
+What I want next:
+1) Verify and place Plan Catalog on App Builder page.
+2) Build next component: kpiDashboard (Active Subscriptions, Unpaid Invoices, Total Payments).
+3) Provide complete code (Apex + LWC html/js/css/meta).
+4) Give deploy commands from correct project path.
+5) Help troubleshoot any error quickly from terminal output.
+
+Important behavior:
+- First confirm current folder and file paths before deploy commands.
+- If any command fails, diagnose from exact error and give corrected command.
+- Keep responses concise and beginner-friendly.
+- Do not change unrelated files.
